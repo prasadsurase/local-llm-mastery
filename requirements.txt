@@ -1,0 +1,29 @@
+# Core
+ollama
+fastapi
+uvicorn[standard]
+pydantic
+gradio
+streamlit
+
+# Data & ML
+pandas
+numpy
+matplotlib
+seaborn
+torch
+torchvision
+torchaudio
+
+# RAG & Agents
+langchain
+langgraph
+chromadb
+
+# GitHub (optional)
+PyGithub
+
+# Development
+black
+ruff
+pytest
